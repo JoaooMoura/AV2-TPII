@@ -20,6 +20,7 @@ export default class ListagemTitulares extends Processo {
                 console.log(this.impressor.imprimir())
             }
         })
+        setTimeout(() => console.log('fuck gpt'), 3000)
     }
     private titular(cliente: Cliente): boolean {
         let verificacao = false
